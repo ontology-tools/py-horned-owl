@@ -435,29 +435,30 @@
 <h1>Installation<a class="headerlink" href="#installation" title="Link to this heading">¶</a></h1>
 <section id="with-pip">
 <h2>With pip<a class="headerlink" href="#with-pip" title="Link to this heading">¶</a></h2>
-<p>The simplest and quickest way to install Py-Horned-OWL is via pip.</p>
+<p>The simplest and quickest way to install Py-Horned-OWL is via pip. Pre-built
+wheels are available for Linux, macOS and Windows on Python 3.10 and newer.</p>
 <div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp gp-VirtualEnv">(.venv)</span> <span class="gp">$ </span>pip<span class="w"> </span>install<span class="w"> </span>py-horned-owl
 </pre></div>
 </div>
 </section>
 <section id="from-source">
 <h2>From source<a class="headerlink" href="#from-source" title="Link to this heading">¶</a></h2>
-<p>Clone the repository from github</p>
-<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>git<span class="w"> </span>checkout<span class="w"> </span>https://github.com/ontology-tools/py-horned-owl.git
+<p>Building from source requires <a class="reference external" href="https://www.rust-lang.org/tools/install">Rust</a>
+and <a class="reference external" href="https://docs.astral.sh/uv/">uv</a>.</p>
+<p>Clone the repository from GitHub:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/ontology-tools/py-horned-owl.git
 <span class="gp">$ </span><span class="nb">cd</span><span class="w"> </span>py-horned-owl
 </pre></div>
 </div>
-<p>It is recommended to use a virtual environment</p>
-<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>python3<span class="w"> </span>-m<span class="w"> </span>virtualenv<span class="w"> </span>.venv
-<span class="gp">$ </span><span class="nb">source</span><span class="w"> </span>.venv/bin/activate
+<p>The <code class="docutils literal notranslate"><span class="pre">Makefile</span></code> wraps the common tasks and creates the virtual environment
+<code class="docutils literal notranslate"><span class="pre">.venv</span></code> if needed:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>make<span class="w"> </span>dev<span class="w">     </span><span class="c1"># build and install into .venv (maturin develop --generate-stubs)</span>
+<span class="gp">$ </span>make<span class="w"> </span>tests<span class="w">   </span><span class="c1"># run the Rust and Python test suites</span>
+<span class="gp">$ </span>make<span class="w"> </span>lib<span class="w">     </span><span class="c1"># build a release wheel into target/wheels/</span>
 </pre></div>
 </div>
-<p>Install the build tool maturin and use <code class="docutils literal notranslate"><span class="pre">maturin</span> <span class="pre">develop</span></code> to build and install the project in the current virtual environment, or <code class="docutils literal notranslate"><span class="pre">maturin</span> <span class="pre">build</span></code> to create wheels. Consult the matuin documentation for further details.</p>
-<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp gp-VirtualEnv">(.venv)</span> <span class="gp">$ </span>pip<span class="w"> </span>install<span class="w"> </span>maturin
-<span class="gp gp-VirtualEnv">(.venv)</span> <span class="gp">$ </span>maturin<span class="w"> </span>develop
-<span class="gp gp-VirtualEnv">(.venv)</span> <span class="gp">$ </span>maturin<span class="w"> </span>build
-</pre></div>
-</div>
+<p>Consult the <a class="reference external" href="https://www.maturin.rs">maturin documentation</a> for further
+build options.</p>
 </section>
 </section>
 
