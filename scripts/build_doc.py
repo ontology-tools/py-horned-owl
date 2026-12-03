@@ -14,11 +14,17 @@ subprocess.call("cargo +nightly rustdoc -Z unstable-options --output-format json
 with open(os.path.join(HORNED_OWL_PATH, "target", "doc", "horned_owl.json")) as f:
     data = json.load(f)
 
-docs = dict([(x['name'], x['docs']) for x in data["index"].values() if
-             x['span'] is not None and x['span']['filename'] == "src/model.rs" and
-             x['name'] is not None and
-             x['docs'] is not None and
-             ('struct' in x['inner'] or 'enum' in x['inner'] or 'variant' in x['inner'])])
+items = [x for x in data["index"].values() if
+         x['span'] is not None and x['span']['filename'] == "src/model.rs" and
+         x['name'] is not None and
+         x['docs'] is not None and
+         ('struct' in x['inner'] or 'enum' in x['inner'] or 'variant' in x['inner'])]
+
+# A variant can share its name with a type (e.g. `ClassExpression::Class` and
+# `struct Class`): the type's docs win, independent of rustdoc's index order.
+docs = {}
+for x in sorted(items, key=lambda x: 'variant' not in x['inner']):
+    docs[x['name']] = x['docs']
 
 lines = [f'    ({n}) => {{ {json.dumps(d)} }};' for n, d in docs.items()]
 lines.sort()

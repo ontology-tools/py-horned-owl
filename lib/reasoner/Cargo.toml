@@ -8,4 +8,4 @@ license = "LGPL-3.0-or-later"
 name = "pyhornedowlreasoner"
 
 [dependencies]
-horned-owl = "^4.0"
+horned-owl = "^6.0"

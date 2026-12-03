@@ -489,7 +489,7 @@ impl PyIndexedOntology {
         index_strategy: IndexCreationStrategy,
     ) -> Self {
         let mut pio = Self::new(index_strategy);
-        let (set_index, _, _) = value.index();
+        let (set_index, _) = value.index();
 
         pio.set_index = set_index;
 
