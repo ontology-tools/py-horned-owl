@@ -1,0 +1,78 @@
+﻿pyhornedowl.profile
+===================
+
+
+
+
+.. py:currentmodule:: pyhornedowl.profile
+.. currentmodule:: pyhornedowl.profile
+  
+
+
+
+
+
+
+.. rubric:: Functions
+
+.. autosummary::
+   :toctree:
+   :nosignatures:
+
+   check_profile
+   conformant_profiles
+
+
+
+
+
+.. rubric:: Classes
+
+.. autosummary::
+   :toctree:
+   :nosignatures:
+
+   Profile
+   ProfileReport
+   UseOfBuiltinDatatypeInDatatypeDefinition
+   UseOfClassExpressionWithTooFewOperands
+   UseOfDataOneOfWithMultipleLiterals
+   UseOfDataRangeWithTooFewOperands
+   UseOfIllegalAxiomKind
+   UseOfIllegalClassExpression
+   UseOfIllegalPunning
+   UseOfNonAtomicClassExpression
+   UseOfNonSimplePropertyInAsymmetricPropertyAxiom
+   UseOfNonSimplePropertyInCardinalityRestriction
+   UseOfNonSimplePropertyInDisjointPropertiesAxiom
+   UseOfNonSimplePropertyInFunctionalPropertyAxiom
+   UseOfNonSimplePropertyInInverseFunctionalPropertyAxiom
+   UseOfNonSimplePropertyInIrreflexivePropertyAxiom
+   UseOfNonSimplePropertyInObjectHasSelf
+   UseOfNonSubClassExpression
+   UseOfNonSuperClassExpression
+   UseOfObjectPropertyInverse
+   UseOfPropertyInChainCausingCycle
+   UseOfReservedVocabulary
+   UseOfUndeclaredAnnotationProperty
+   UseOfUndeclaredClass
+   UseOfUndeclaredDataProperty
+   UseOfUndeclaredDatatype
+   UseOfUndeclaredObjectProperty
+   Violation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

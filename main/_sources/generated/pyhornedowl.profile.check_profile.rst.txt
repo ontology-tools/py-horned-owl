@@ -1,0 +1,6 @@
+check\_profile
+==============
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autofunction:: pyhornedowl.profile.check_profile

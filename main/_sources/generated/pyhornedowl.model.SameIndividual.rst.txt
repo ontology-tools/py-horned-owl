@@ -1,0 +1,10 @@
+SameIndividual
+==============
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: SameIndividual
+   :members:
+   :undoc-members:
+   
+   

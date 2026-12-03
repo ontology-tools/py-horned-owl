@@ -1,0 +1,45 @@
+﻿pyhornedowl.vocab
+=================
+
+
+
+
+.. py:currentmodule:: pyhornedowl.vocab
+.. currentmodule:: pyhornedowl.vocab
+  
+
+
+
+
+
+
+
+
+
+
+.. rubric:: Classes
+
+.. autosummary::
+   :toctree:
+   :nosignatures:
+
+   OWL
+   RDF
+   RDFS
+   XSD
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
