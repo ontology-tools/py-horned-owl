@@ -1,0 +1,10 @@
+pyhornedowl.model.NegativeObjectPropertyAssertion
+=================================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: NegativeObjectPropertyAssertion
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+pyhornedowl.profile.UseOfIllegalAxiomKind
+=========================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfIllegalAxiomKind
+   :members:
+   :undoc-members:
+   
+   

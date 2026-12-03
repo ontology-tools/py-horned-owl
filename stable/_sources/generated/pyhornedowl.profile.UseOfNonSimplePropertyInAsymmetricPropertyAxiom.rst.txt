@@ -1,0 +1,10 @@
+pyhornedowl.profile.UseOfNonSimplePropertyInAsymmetricPropertyAxiom
+===================================================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonSimplePropertyInAsymmetricPropertyAxiom
+   :members:
+   :undoc-members:
+   
+   

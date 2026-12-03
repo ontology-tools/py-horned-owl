@@ -1,0 +1,6 @@
+pyhornedowl.profile.conformant\_profiles
+========================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autofunction:: conformant_profiles

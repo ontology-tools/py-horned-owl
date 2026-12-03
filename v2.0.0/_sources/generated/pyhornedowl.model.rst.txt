@@ -1,0 +1,179 @@
+﻿pyhornedowl.model
+=================
+
+
+
+
+.. py:currentmodule:: pyhornedowl.model
+.. currentmodule:: pyhornedowl.model
+  
+
+
+
+
+
+
+
+
+
+
+.. rubric:: Classes
+
+.. autosummary::
+   :toctree:
+   :nosignatures:
+
+   AnnotatedComponent
+   Annotation
+   AnnotationAssertion
+   AnnotationProperty
+   AnnotationPropertyDomain
+   AnnotationPropertyRange
+   AnonymousIndividual
+   AsymmetricObjectProperty
+   BuiltInAtom
+   Class
+   ClassAssertion
+   ClassAtom
+   DataAllValuesFrom
+   DataComplementOf
+   DataExactCardinality
+   DataHasValue
+   DataIntersectionOf
+   DataMaxCardinality
+   DataMinCardinality
+   DataOneOf
+   DataProperty
+   DataPropertyAssertion
+   DataPropertyAtom
+   DataPropertyDomain
+   DataPropertyRange
+   DataRangeAtom
+   DataSomeValuesFrom
+   DataUnionOf
+   Datatype
+   DatatypeDefinition
+   DatatypeLiteral
+   DatatypeRestriction
+   DeclareAnnotationProperty
+   DeclareClass
+   DeclareDataProperty
+   DeclareDatatype
+   DeclareNamedIndividual
+   DeclareObjectProperty
+   DifferentIndividuals
+   DifferentIndividualsAtom
+   DisjointClasses
+   DisjointDataProperties
+   DisjointObjectProperties
+   DisjointUnion
+   DocIRI
+   EquivalentClasses
+   EquivalentDataProperties
+   EquivalentObjectProperties
+   Facet
+   FacetRestriction
+   FunctionalDataProperty
+   FunctionalObjectProperty
+   HasKey
+   IRI
+   Import
+   InverseFunctionalObjectProperty
+   InverseObjectProperties
+   InverseObjectProperty
+   IrreflexiveObjectProperty
+   LanguageLiteral
+   NamedIndividual
+   NegativeDataPropertyAssertion
+   NegativeObjectPropertyAssertion
+   ObjectAllValuesFrom
+   ObjectComplementOf
+   ObjectExactCardinality
+   ObjectHasSelf
+   ObjectHasValue
+   ObjectIntersectionOf
+   ObjectMaxCardinality
+   ObjectMinCardinality
+   ObjectOneOf
+   ObjectProperty
+   ObjectPropertyAssertion
+   ObjectPropertyAtom
+   ObjectPropertyDomain
+   ObjectPropertyRange
+   ObjectSomeValuesFrom
+   ObjectUnionOf
+   OntologyAnnotation
+   OntologyID
+   ReflexiveObjectProperty
+   Rule
+   SameIndividual
+   SameIndividualAtom
+   SimpleLiteral
+   SubAnnotationPropertyOf
+   SubClassOf
+   SubDataPropertyOf
+   SubObjectPropertyOf
+   SymmetricObjectProperty
+   TransitiveObjectProperty
+   Variable
+
+
+
+
+
+
+
+
+
+.. rubric:: Module aliases
+
+.. py:type:: AnnotationSubject
+   :canonical: ~pyhornedowl.model.IRI | ~pyhornedowl.model.AnonymousIndividual
+
+.. py:type:: AnnotationValue
+   :canonical: ~pyhornedowl.model.SimpleLiteral | ~pyhornedowl.model.LanguageLiteral | ~pyhornedowl.model.DatatypeLiteral | ~pyhornedowl.model.IRI | ~pyhornedowl.model.AnonymousIndividual
+
+.. py:type:: Atom
+   :canonical: ~pyhornedowl.model.BuiltInAtom | ~pyhornedowl.model.ClassAtom | ~pyhornedowl.model.DataPropertyAtom | ~pyhornedowl.model.DataRangeAtom | ~pyhornedowl.model.DifferentIndividualsAtom | ~pyhornedowl.model.ObjectPropertyAtom | ~pyhornedowl.model.SameIndividualAtom
+
+.. py:type:: ClassExpression
+   :canonical: ~pyhornedowl.model.Class | ~pyhornedowl.model.ObjectIntersectionOf | ~pyhornedowl.model.ObjectUnionOf | ~pyhornedowl.model.ObjectComplementOf | ~pyhornedowl.model.ObjectOneOf | ~pyhornedowl.model.ObjectSomeValuesFrom | ~pyhornedowl.model.ObjectAllValuesFrom | ~pyhornedowl.model.ObjectHasValue | ~pyhornedowl.model.ObjectHasSelf | ~pyhornedowl.model.ObjectMinCardinality | ~pyhornedowl.model.ObjectMaxCardinality | ~pyhornedowl.model.ObjectExactCardinality | ~pyhornedowl.model.DataSomeValuesFrom | ~pyhornedowl.model.DataAllValuesFrom | ~pyhornedowl.model.DataHasValue | ~pyhornedowl.model.DataMinCardinality | ~pyhornedowl.model.DataMaxCardinality | ~pyhornedowl.model.DataExactCardinality
+
+.. py:type:: Component
+   :canonical: ~pyhornedowl.model.OntologyID | ~pyhornedowl.model.DocIRI | ~pyhornedowl.model.OntologyAnnotation | ~pyhornedowl.model.Import | ~pyhornedowl.model.DeclareClass | ~pyhornedowl.model.DeclareObjectProperty | ~pyhornedowl.model.DeclareAnnotationProperty | ~pyhornedowl.model.DeclareDataProperty | ~pyhornedowl.model.DeclareNamedIndividual | ~pyhornedowl.model.DeclareDatatype | ~pyhornedowl.model.SubClassOf | ~pyhornedowl.model.EquivalentClasses | ~pyhornedowl.model.DisjointClasses | ~pyhornedowl.model.DisjointUnion | ~pyhornedowl.model.SubObjectPropertyOf | ~pyhornedowl.model.EquivalentObjectProperties | ~pyhornedowl.model.DisjointObjectProperties | ~pyhornedowl.model.InverseObjectProperties | ~pyhornedowl.model.ObjectPropertyDomain | ~pyhornedowl.model.ObjectPropertyRange | ~pyhornedowl.model.FunctionalObjectProperty | ~pyhornedowl.model.InverseFunctionalObjectProperty | ~pyhornedowl.model.ReflexiveObjectProperty | ~pyhornedowl.model.IrreflexiveObjectProperty | ~pyhornedowl.model.SymmetricObjectProperty | ~pyhornedowl.model.AsymmetricObjectProperty | ~pyhornedowl.model.TransitiveObjectProperty | ~pyhornedowl.model.SubDataPropertyOf | ~pyhornedowl.model.EquivalentDataProperties | ~pyhornedowl.model.DisjointDataProperties | ~pyhornedowl.model.DataPropertyDomain | ~pyhornedowl.model.DataPropertyRange | ~pyhornedowl.model.FunctionalDataProperty | ~pyhornedowl.model.DatatypeDefinition | ~pyhornedowl.model.HasKey | ~pyhornedowl.model.SameIndividual | ~pyhornedowl.model.DifferentIndividuals | ~pyhornedowl.model.ClassAssertion | ~pyhornedowl.model.ObjectPropertyAssertion | ~pyhornedowl.model.NegativeObjectPropertyAssertion | ~pyhornedowl.model.DataPropertyAssertion | ~pyhornedowl.model.NegativeDataPropertyAssertion | ~pyhornedowl.model.AnnotationAssertion | ~pyhornedowl.model.SubAnnotationPropertyOf | ~pyhornedowl.model.AnnotationPropertyDomain | ~pyhornedowl.model.AnnotationPropertyRange | ~pyhornedowl.model.Rule
+
+.. py:type:: DArgument
+   :canonical: ~pyhornedowl.model.SimpleLiteral | ~pyhornedowl.model.LanguageLiteral | ~pyhornedowl.model.DatatypeLiteral | ~pyhornedowl.model.Variable
+
+.. py:type:: DataRange
+   :canonical: ~pyhornedowl.model.Datatype | ~pyhornedowl.model.DataIntersectionOf | ~pyhornedowl.model.DataUnionOf | ~pyhornedowl.model.DataComplementOf | ~pyhornedowl.model.DataOneOf | ~pyhornedowl.model.DatatypeRestriction
+
+.. py:type:: IArgument
+   :canonical: ~pyhornedowl.model.AnonymousIndividual | ~pyhornedowl.model.NamedIndividual | ~pyhornedowl.model.Variable
+
+.. py:type:: Individual
+   :canonical: ~pyhornedowl.model.AnonymousIndividual | ~pyhornedowl.model.NamedIndividual
+
+.. py:type:: IRIParam
+   :canonical: ~pyhornedowl.model.IRI | str | ~typing.Tuple[str, bool]
+
+.. py:type:: Literal
+   :canonical: ~pyhornedowl.model.SimpleLiteral | ~pyhornedowl.model.LanguageLiteral | ~pyhornedowl.model.DatatypeLiteral
+
+.. py:type:: ObjectPropertyExpression
+   :canonical: ~pyhornedowl.model.ObjectProperty | ~pyhornedowl.model.InverseObjectProperty
+
+.. py:type:: PropertyExpression
+   :canonical: ~pyhornedowl.model.ObjectProperty | ~pyhornedowl.model.InverseObjectProperty | ~pyhornedowl.model.DataProperty | ~pyhornedowl.model.AnnotationProperty
+
+.. py:type:: SubObjectPropertyExpression
+   :canonical: ~typing.List[~pyhornedowl.model.ObjectProperty | ~pyhornedowl.model.InverseObjectProperty] | ~pyhornedowl.model.ObjectProperty | ~pyhornedowl.model.InverseObjectProperty
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,10 @@
+pyhornedowl.profile.UseOfNonAtomicClassExpression
+=================================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonAtomicClassExpression
+   :members:
+   :undoc-members:
+   
+   

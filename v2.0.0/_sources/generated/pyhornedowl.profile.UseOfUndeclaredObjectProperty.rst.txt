@@ -1,0 +1,10 @@
+pyhornedowl.profile.UseOfUndeclaredObjectProperty
+=================================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfUndeclaredObjectProperty
+   :members:
+   :undoc-members:
+   
+   

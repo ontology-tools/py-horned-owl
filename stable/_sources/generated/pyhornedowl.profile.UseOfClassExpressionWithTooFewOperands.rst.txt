@@ -1,0 +1,10 @@
+pyhornedowl.profile.UseOfClassExpressionWithTooFewOperands
+==========================================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfClassExpressionWithTooFewOperands
+   :members:
+   :undoc-members:
+   
+   

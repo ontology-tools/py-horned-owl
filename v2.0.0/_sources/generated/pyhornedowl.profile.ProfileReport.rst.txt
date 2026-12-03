@@ -1,0 +1,10 @@
+pyhornedowl.profile.ProfileReport
+=================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: ProfileReport
+   :members:
+   :undoc-members:
+   
+   

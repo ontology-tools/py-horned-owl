@@ -4,7 +4,6 @@
 
 
 
-
 .. py:currentmodule:: pyhornedowl
 .. currentmodule:: pyhornedowl
   
@@ -44,8 +43,6 @@
 
 
 
-
-.. rubric:: Module aliases
 
 
 

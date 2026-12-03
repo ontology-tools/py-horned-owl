@@ -1,0 +1,10 @@
+pyhornedowl.model.ObjectPropertyDomain
+======================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectPropertyDomain
+   :members:
+   :undoc-members:
+   
+   

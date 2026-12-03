@@ -1,0 +1,10 @@
+pyhornedowl.profile.UseOfReservedVocabulary
+===========================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfReservedVocabulary
+   :members:
+   :undoc-members:
+   
+   

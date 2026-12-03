@@ -1,0 +1,10 @@
+pyhornedowl.profile.UseOfNonSimplePropertyInFunctionalPropertyAxiom
+===================================================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonSimplePropertyInFunctionalPropertyAxiom
+   :members:
+   :undoc-members:
+   
+   

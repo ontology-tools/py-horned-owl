@@ -1,0 +1,10 @@
+pyhornedowl.profile.UseOfIllegalPunning
+=======================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfIllegalPunning
+   :members:
+   :undoc-members:
+   
+   

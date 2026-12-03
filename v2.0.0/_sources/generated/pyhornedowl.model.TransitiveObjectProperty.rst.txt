@@ -1,0 +1,10 @@
+pyhornedowl.model.TransitiveObjectProperty
+==========================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: TransitiveObjectProperty
+   :members:
+   :undoc-members:
+   
+   

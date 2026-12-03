@@ -1,0 +1,10 @@
+pyhornedowl.model.AsymmetricObjectProperty
+==========================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: AsymmetricObjectProperty
+   :members:
+   :undoc-members:
+   
+   

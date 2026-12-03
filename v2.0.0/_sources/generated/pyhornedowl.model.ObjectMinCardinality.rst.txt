@@ -1,0 +1,10 @@
+pyhornedowl.model.ObjectMinCardinality
+======================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectMinCardinality
+   :members:
+   :undoc-members:
+   
+   

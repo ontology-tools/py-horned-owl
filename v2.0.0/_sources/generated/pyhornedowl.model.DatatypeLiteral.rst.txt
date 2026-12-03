@@ -1,0 +1,10 @@
+pyhornedowl.model.DatatypeLiteral
+=================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DatatypeLiteral
+   :members:
+   :undoc-members:
+   
+   

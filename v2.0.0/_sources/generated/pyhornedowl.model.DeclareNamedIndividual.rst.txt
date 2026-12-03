@@ -1,0 +1,10 @@
+pyhornedowl.model.DeclareNamedIndividual
+========================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DeclareNamedIndividual
+   :members:
+   :undoc-members:
+   
+   

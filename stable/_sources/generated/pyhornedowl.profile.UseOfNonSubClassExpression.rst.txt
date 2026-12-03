@@ -1,0 +1,10 @@
+pyhornedowl.profile.UseOfNonSubClassExpression
+==============================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonSubClassExpression
+   :members:
+   :undoc-members:
+   
+   
