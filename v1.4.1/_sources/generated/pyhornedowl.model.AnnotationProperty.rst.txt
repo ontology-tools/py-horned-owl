@@ -1,0 +1,10 @@
+pyhornedowl.model.AnnotationProperty
+====================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: AnnotationProperty
+   :members:
+   :undoc-members:
+   
+   

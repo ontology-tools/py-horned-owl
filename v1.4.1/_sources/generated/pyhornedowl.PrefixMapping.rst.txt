@@ -1,0 +1,10 @@
+pyhornedowl.PrefixMapping
+=========================
+
+.. currentmodule:: pyhornedowl
+
+.. autoclass:: PrefixMapping
+   :members:
+   :undoc-members:
+   
+   

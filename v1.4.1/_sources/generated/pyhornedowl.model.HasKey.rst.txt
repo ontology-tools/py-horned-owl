@@ -1,0 +1,10 @@
+pyhornedowl.model.HasKey
+========================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: HasKey
+   :members:
+   :undoc-members:
+   
+   

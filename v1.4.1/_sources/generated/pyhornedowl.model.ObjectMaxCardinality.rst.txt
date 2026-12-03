@@ -1,0 +1,10 @@
+pyhornedowl.model.ObjectMaxCardinality
+======================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectMaxCardinality
+   :members:
+   :undoc-members:
+   
+   

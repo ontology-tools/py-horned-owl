@@ -1,0 +1,10 @@
+pyhornedowl.model.LanguageLiteral
+=================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: LanguageLiteral
+   :members:
+   :undoc-members:
+   
+   

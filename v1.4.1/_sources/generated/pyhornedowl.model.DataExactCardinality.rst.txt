@@ -1,0 +1,10 @@
+pyhornedowl.model.DataExactCardinality
+======================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataExactCardinality
+   :members:
+   :undoc-members:
+   
+   

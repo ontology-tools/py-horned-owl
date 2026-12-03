@@ -1,0 +1,10 @@
+pyhornedowl.model.FunctionalObjectProperty
+==========================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: FunctionalObjectProperty
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+pyhornedowl.model.ObjectComplementOf
+====================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectComplementOf
+   :members:
+   :undoc-members:
+   
+   

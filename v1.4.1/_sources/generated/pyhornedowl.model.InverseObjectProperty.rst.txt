@@ -1,0 +1,10 @@
+pyhornedowl.model.InverseObjectProperty
+=======================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: InverseObjectProperty
+   :members:
+   :undoc-members:
+   
+   

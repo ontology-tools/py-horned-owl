@@ -1,0 +1,10 @@
+pyhornedowl.model.ObjectSomeValuesFrom
+======================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectSomeValuesFrom
+   :members:
+   :undoc-members:
+   
+   

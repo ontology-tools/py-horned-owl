@@ -1,0 +1,10 @@
+pyhornedowl.model.SymmetricObjectProperty
+=========================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: SymmetricObjectProperty
+   :members:
+   :undoc-members:
+   
+   

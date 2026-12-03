@@ -1,0 +1,10 @@
+pyhornedowl.model.AnonymousIndividual
+=====================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: AnonymousIndividual
+   :members:
+   :undoc-members:
+   
+   

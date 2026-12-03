@@ -6,7 +6,7 @@
 <link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="pyhornedowl.model" href="pyhornedowl.model.html"><link rel="prev" title="pyhornedowl.PrefixMapping" href="pyhornedowl.PrefixMapping.html">
 
     <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
-        <title>pyhornedowl.PyIndexedOntology - py-horned-owl 1.4.0 documentation</title>
+        <title>pyhornedowl.PyIndexedOntology - py-horned-owl 1.4.1 documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
@@ -161,7 +161,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../index.html"><div class="brand">py-horned-owl 1.4.0 documentation</div></a>
+      <a href="../index.html"><div class="brand">py-horned-owl 1.4.1 documentation</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -182,7 +182,7 @@
       
       <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
   
-  <span class="sidebar-brand-text">py-horned-owl 1.4.0 documentation</span>
+  <span class="sidebar-brand-text">py-horned-owl 1.4.1 documentation</span>
   
 </a><div class="version-switcher" style="padding: 0 var(--sidebar-item-spacing-horizontal) .5rem;">
   <select id="version-select" aria-label="Documentation version" style="width:100%"></select>
@@ -501,7 +501,7 @@
 
 <dl class="py method">
 <dt class="sig sig-object py" id="pyhornedowl.PyIndexedOntology.get_annotation">
-<span class="sig-name descname"><span class="pre">get_annotation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">class_iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ann_iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pyhornedowl.PyIndexedOntology.get_annotation" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">get_annotation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">entity_iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ann_iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span></span><a class="headerlink" href="#pyhornedowl.PyIndexedOntology.get_annotation" title="Link to this definition">¶</a></dt>
 <dd><p>Gets the first annotated value for an entity and annotation property.</p>
 <p>Note: If there are multiple annotation axioms for the queried entity and annotation property,
 the order is neither necessarily the same as in the ontology neither is it stable.
@@ -516,7 +516,7 @@ Get all annotation values with <code class="code docutils literal notranslate"><
 
 <dl class="py method">
 <dt class="sig sig-object py" id="pyhornedowl.PyIndexedOntology.get_annotations">
-<span class="sig-name descname"><span class="pre">get_annotations</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">class_iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ann_iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">List</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#pyhornedowl.PyIndexedOntology.get_annotations" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">get_annotations</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">entity_iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ann_iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">List</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#pyhornedowl.PyIndexedOntology.get_annotations" title="Link to this definition">¶</a></dt>
 <dd><p>Gets all annotated value for an entity and annotation property.</p>
 <p>Note: The order is neither necessarily the same as in the ontology neither is it stable.
 Get all annotation values with <code class="code docutils literal notranslate"><span class="pre">PyIndexedOntology.get_annotations</span></code>.</p>
@@ -613,15 +613,21 @@ Get all annotation values with <code class="code docutils literal notranslate"><
 </dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="pyhornedowl.PyIndexedOntology.get_root_classes">
+<span class="sig-name descname"><span class="pre">get_root_classes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">Set</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#pyhornedowl.PyIndexedOntology.get_root_classes" title="Link to this definition">¶</a></dt>
+<dd><p>Gets all (named) root classes, i.e. all classes with no superclasses (except owl:Thing).</p>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="pyhornedowl.PyIndexedOntology.get_subclasses">
 <span class="sig-name descname"><span class="pre">get_subclasses</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">Set</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#pyhornedowl.PyIndexedOntology.get_subclasses" title="Link to this definition">¶</a></dt>
-<dd><p>Gets all direct subclasses of an entity.</p>
+<dd><p>Gets all asserted (named) direct subclasses of a class.</p>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="pyhornedowl.PyIndexedOntology.get_superclasses">
 <span class="sig-name descname"><span class="pre">get_superclasses</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">iri</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">model.IRIParam</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">Set</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#pyhornedowl.PyIndexedOntology.get_superclasses" title="Link to this definition">¶</a></dt>
-<dd><p>Gets all direct superclasses of an entity.</p>
+<dd><p>Gets all asserted (named) direct superclasses of a class.</p>
 </dd></dl>
 
 <dl class="py method">
@@ -786,6 +792,7 @@ Defaults to OWL/XML</p>
 <li><a class="reference internal" href="#pyhornedowl.PyIndexedOntology.get_iri_for_label"><code class="docutils literal notranslate"><span class="pre">PyIndexedOntology.get_iri_for_label()</span></code></a></li>
 <li><a class="reference internal" href="#pyhornedowl.PyIndexedOntology.get_named_individuals"><code class="docutils literal notranslate"><span class="pre">PyIndexedOntology.get_named_individuals()</span></code></a></li>
 <li><a class="reference internal" href="#pyhornedowl.PyIndexedOntology.get_object_properties"><code class="docutils literal notranslate"><span class="pre">PyIndexedOntology.get_object_properties()</span></code></a></li>
+<li><a class="reference internal" href="#pyhornedowl.PyIndexedOntology.get_root_classes"><code class="docutils literal notranslate"><span class="pre">PyIndexedOntology.get_root_classes()</span></code></a></li>
 <li><a class="reference internal" href="#pyhornedowl.PyIndexedOntology.get_subclasses"><code class="docutils literal notranslate"><span class="pre">PyIndexedOntology.get_subclasses()</span></code></a></li>
 <li><a class="reference internal" href="#pyhornedowl.PyIndexedOntology.get_superclasses"><code class="docutils literal notranslate"><span class="pre">PyIndexedOntology.get_superclasses()</span></code></a></li>
 <li><a class="reference internal" href="#pyhornedowl.PyIndexedOntology.get_version_iri"><code class="docutils literal notranslate"><span class="pre">PyIndexedOntology.get_version_iri()</span></code></a></li>
@@ -811,7 +818,7 @@ Defaults to OWL/XML</p>
       
     </aside>
   </div>
-</div><script src="../_static/documentation_options.js?v=9172181d"></script>
+</div><script src="../_static/documentation_options.js?v=350a9c04"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
