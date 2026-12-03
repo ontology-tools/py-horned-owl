@@ -1,0 +1,10 @@
+DataAllValuesFrom
+=================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataAllValuesFrom
+   :members:
+   :undoc-members:
+   
+   

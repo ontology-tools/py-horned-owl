@@ -1,0 +1,10 @@
+UseOfUndeclaredClass
+====================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfUndeclaredClass
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+DifferentIndividuals
+====================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DifferentIndividuals
+   :members:
+   :undoc-members:
+   
+   

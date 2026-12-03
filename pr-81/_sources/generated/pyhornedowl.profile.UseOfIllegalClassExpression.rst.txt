@@ -1,0 +1,10 @@
+UseOfIllegalClassExpression
+===========================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfIllegalClassExpression
+   :members:
+   :undoc-members:
+   
+   

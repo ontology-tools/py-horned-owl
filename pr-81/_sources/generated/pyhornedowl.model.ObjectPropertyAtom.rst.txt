@@ -1,0 +1,10 @@
+ObjectPropertyAtom
+==================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectPropertyAtom
+   :members:
+   :undoc-members:
+   
+   

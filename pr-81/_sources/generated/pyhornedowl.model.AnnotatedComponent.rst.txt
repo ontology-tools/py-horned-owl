@@ -1,0 +1,10 @@
+AnnotatedComponent
+==================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: AnnotatedComponent
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+UseOfDataRangeWithTooFewOperands
+================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfDataRangeWithTooFewOperands
+   :members:
+   :undoc-members:
+   
+   
