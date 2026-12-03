@@ -1,6 +1,0 @@
-open\_ontology\_from\_file
-==========================
-
-.. currentmodule:: pyhornedowl
-
-.. autofunction:: pyhornedowl.open_ontology_from_file
