@@ -1,0 +1,10 @@
+pyhornedowl.model.DataOneOf
+===========================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataOneOf
+   :members:
+   :undoc-members:
+   
+   

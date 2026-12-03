@@ -1,0 +1,10 @@
+pyhornedowl.model.DataPropertyAssertion
+=======================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataPropertyAssertion
+   :members:
+   :undoc-members:
+   
+   

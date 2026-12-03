@@ -1,0 +1,10 @@
+pyhornedowl.model.SimpleLiteral
+===============================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: SimpleLiteral
+   :members:
+   :undoc-members:
+   
+   

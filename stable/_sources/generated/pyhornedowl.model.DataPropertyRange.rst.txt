@@ -1,0 +1,10 @@
+pyhornedowl.model.DataPropertyRange
+===================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataPropertyRange
+   :members:
+   :undoc-members:
+   
+   

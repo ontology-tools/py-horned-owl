@@ -1,0 +1,146 @@
+﻿pyhornedowl.model
+=================
+
+
+
+
+
+.. py:currentmodule:: pyhornedowl.model
+.. currentmodule:: pyhornedowl.model
+  
+
+
+
+
+
+
+
+
+
+
+.. rubric:: Classes
+
+.. autosummary::
+   :toctree:
+   :nosignatures:
+
+   AnnotatedComponent
+   Annotation
+   AnnotationAssertion
+   AnnotationProperty
+   AnnotationPropertyDomain
+   AnnotationPropertyRange
+   AnonymousIndividual
+   AsymmetricObjectProperty
+   BuiltInAtom
+   Class
+   ClassAssertion
+   ClassAtom
+   DataAllValuesFrom
+   DataComplementOf
+   DataExactCardinality
+   DataHasValue
+   DataIntersectionOf
+   DataMaxCardinality
+   DataMinCardinality
+   DataOneOf
+   DataProperty
+   DataPropertyAssertion
+   DataPropertyAtom
+   DataPropertyDomain
+   DataPropertyRange
+   DataRangeAtom
+   DataSomeValuesFrom
+   DataUnionOf
+   Datatype
+   DatatypeDefinition
+   DatatypeLiteral
+   DatatypeRestriction
+   DeclareAnnotationProperty
+   DeclareClass
+   DeclareDataProperty
+   DeclareDatatype
+   DeclareNamedIndividual
+   DeclareObjectProperty
+   DifferentIndividuals
+   DifferentIndividualsAtom
+   DisjointClasses
+   DisjointDataProperties
+   DisjointObjectProperties
+   DisjointUnion
+   DocIRI
+   EquivalentClasses
+   EquivalentDataProperties
+   EquivalentObjectProperties
+   Facet
+   FacetRestriction
+   FunctionalDataProperty
+   FunctionalObjectProperty
+   HasKey
+   IRI
+   Import
+   InverseFunctionalObjectProperty
+   InverseObjectProperties
+   InverseObjectProperty
+   IrreflexiveObjectProperty
+   LanguageLiteral
+   NamedIndividual
+   NegativeDataPropertyAssertion
+   NegativeObjectPropertyAssertion
+   ObjectAllValuesFrom
+   ObjectComplementOf
+   ObjectExactCardinality
+   ObjectHasSelf
+   ObjectHasValue
+   ObjectIntersectionOf
+   ObjectMaxCardinality
+   ObjectMinCardinality
+   ObjectOneOf
+   ObjectProperty
+   ObjectPropertyAssertion
+   ObjectPropertyAtom
+   ObjectPropertyDomain
+   ObjectPropertyRange
+   ObjectSomeValuesFrom
+   ObjectUnionOf
+   OntologyAnnotation
+   OntologyID
+   ReflexiveObjectProperty
+   Rule
+   SameIndividual
+   SameIndividualAtom
+   SimpleLiteral
+   SubAnnotationPropertyOf
+   SubClassOf
+   SubDataPropertyOf
+   SubObjectPropertyOf
+   SymmetricObjectProperty
+   TransitiveObjectProperty
+   Variable
+
+
+
+
+
+
+
+
+.. rubric:: Module aliases
+
+
+.. autodata:: AnnotationSubject
+.. autodata:: AnnotationValue
+.. autodata:: ClassExpression
+.. autodata:: DataRange
+.. autodata:: Individual
+.. autodata:: Literal
+.. autodata:: ObjectPropertyExpression
+.. autodata:: PropertyExpression
+.. autodata:: SubObjectPropertyExpression
+
+
+
+
+
+
+

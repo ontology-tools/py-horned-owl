@@ -1,0 +1,10 @@
+pyhornedowl.model.FacetRestriction
+==================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: FacetRestriction
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+pyhornedowl.model.ObjectUnionOf
+===============================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectUnionOf
+   :members:
+   :undoc-members:
+   
+   

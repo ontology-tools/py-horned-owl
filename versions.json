@@ -1,6 +1,14 @@
 [
   {
+    "name": "stable (v1.4.0)",
+    "url": "stable/"
+  },
+  {
     "name": "main (dev)",
     "url": "main/"
+  },
+  {
+    "name": "v1.4.0",
+    "url": "v1.4.0/"
   }
 ]

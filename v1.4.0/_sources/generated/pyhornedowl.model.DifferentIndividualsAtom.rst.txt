@@ -1,0 +1,10 @@
+pyhornedowl.model.DifferentIndividualsAtom
+==========================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DifferentIndividualsAtom
+   :members:
+   :undoc-members:
+   
+   

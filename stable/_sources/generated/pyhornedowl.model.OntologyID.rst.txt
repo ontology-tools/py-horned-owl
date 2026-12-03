@@ -1,0 +1,10 @@
+pyhornedowl.model.OntologyID
+============================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: OntologyID
+   :members:
+   :undoc-members:
+   
+   

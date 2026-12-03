@@ -1,0 +1,10 @@
+pyhornedowl.model.ClassAssertion
+================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ClassAssertion
+   :members:
+   :undoc-members:
+   
+   

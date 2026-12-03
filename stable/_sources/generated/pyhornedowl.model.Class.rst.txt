@@ -1,0 +1,10 @@
+pyhornedowl.model.Class
+=======================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: Class
+   :members:
+   :undoc-members:
+   
+   

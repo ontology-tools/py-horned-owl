@@ -1,0 +1,10 @@
+pyhornedowl.model.ReflexiveObjectProperty
+=========================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ReflexiveObjectProperty
+   :members:
+   :undoc-members:
+   
+   

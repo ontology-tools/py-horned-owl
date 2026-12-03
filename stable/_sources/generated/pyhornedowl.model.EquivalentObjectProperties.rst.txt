@@ -1,0 +1,10 @@
+pyhornedowl.model.EquivalentObjectProperties
+============================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: EquivalentObjectProperties
+   :members:
+   :undoc-members:
+   
+   

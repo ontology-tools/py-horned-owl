@@ -1,0 +1,10 @@
+pyhornedowl.model.DisjointUnion
+===============================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DisjointUnion
+   :members:
+   :undoc-members:
+   
+   

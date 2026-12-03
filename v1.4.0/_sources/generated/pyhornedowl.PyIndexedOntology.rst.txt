@@ -1,0 +1,10 @@
+pyhornedowl.PyIndexedOntology
+=============================
+
+.. currentmodule:: pyhornedowl
+
+.. autoclass:: PyIndexedOntology
+   :members:
+   :undoc-members:
+   
+   

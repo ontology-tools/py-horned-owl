@@ -1,0 +1,10 @@
+pyhornedowl.model.DataIntersectionOf
+====================================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataIntersectionOf
+   :members:
+   :undoc-members:
+   
+   
