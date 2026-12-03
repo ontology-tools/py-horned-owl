@@ -1,5 +1,6 @@
 # py-horned-owl
-An experimental bridge from horned-owl to python using PyO3. 
+
+*py-horned-owl* is a library for processing and manipulating documents written using the Web Ontology Language (OWL). It is a bridge from [horned-owl](https://github.com/phillord/horned-owl/) to Python using PyO3.
 
 
 ## Installation

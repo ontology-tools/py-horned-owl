@@ -213,40 +213,68 @@ jobs:
       - name: "Build docs"
         working-directory: docs
         run: sphinx-build -b html source build
-      - name: Fix permissions
-        run: |
-          chmod -c -R +rX "docs/build/" | while read line; do
-            echo "::warning title=Invalid file permissions automatically fixed::$line"
-          done
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Upload docs
+        uses: actions/upload-artifact@v6
         with:
+          name: docs-html
           path: docs/build
 
-    # Deploy job
   deploy-docs:
-    # Add a dependency to the build job
-    needs: build-docs
-
-    if: ${{ startsWith(github.ref, 'refs/tags/') }}
-
-    # Grant GITHUB_TOKEN the permissions required to make a Pages deployment
-    permissions:
-      contents: read
-      pages: write      # to deploy to Pages
-      id-token: write   # to verify the deployment originates from an appropriate source
-
-    # Deploy to the github-pages environment
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    # Specify runner + deployment step
+    needs: [build-docs, tests]
+    if: >-
+      github.event_name == 'push' &&
+      (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: gh-pages
+      cancel-in-progress: false
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4 # or specific "vX.X.X" version tag for this action
+      - uses: actions/checkout@v6
+        with:
+          path: src
+          sparse-checkout: scripts
+      - uses: actions/download-artifact@v6
+        with:
+          name: docs-html
+          path: html
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: site
+      - name: Publish version folder
+        run: src/scripts/publish-docs.sh html "$VERSION" site
+        env:
+          VERSION: ${{ github.ref_type == 'tag' && github.ref_name || 'main' }}
+
+  # Preview of a PR's docs at /pr-<number>/ on gh-pages.
+  preview-docs:
+    needs: build-docs
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: gh-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: src
+          sparse-checkout: scripts
+      - uses: actions/download-artifact@v6
+        with:
+          name: docs-html
+          path: html
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: site
+      - name: Publish preview folder
+        run: src/scripts/publish-docs.sh html "pr-${{ github.event.number }}" site
 
   tests:
     needs: linux

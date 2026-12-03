@@ -1,0 +1,34 @@
+# Remove a PR's docs preview (/pr-<number>/ on gh-pages, published by the
+# preview-docs job in CI.yaml) once the PR is merged or closed.
+name: Docs preview cleanup
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: gh-pages          # shared with CI.yaml's docs jobs
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+      - name: Remove preview folder
+        env:
+          PREVIEW: pr-${{ github.event.number }}
+        run: |
+          [[ -d "$PREVIEW" ]] || { echo "No preview to remove"; exit 0; }
+          git rm -rq "$PREVIEW"
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898333+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "docs: remove preview $PREVIEW"
+          git push

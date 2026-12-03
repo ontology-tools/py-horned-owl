@@ -1,0 +1,31 @@
+<div class="version-switcher" style="padding: 0 var(--sidebar-item-spacing-horizontal) .5rem;">
+  <select id="version-select" aria-label="Documentation version" style="width:100%"></select>
+</div>
+<script>
+(() => {
+  // data-content_root (Sphinx >= 7.2) points at this version's root, e.g. .../py-horned-owl/v2.0.0/
+  const versionRoot = new URL(document.documentElement.dataset.content_root || "./", location.href);
+  const siteRoot = new URL("../", versionRoot);
+  const current = versionRoot.href.slice(siteRoot.href.length);
+  const page = location.href.slice(versionRoot.href.length);
+  const select = document.getElementById("version-select");
+
+  fetch(new URL("versions.json", siteRoot))
+    .then(r => r.json())
+    .then(versions => {
+      for (const v of versions) select.add(new Option(v.name, v.url, false, v.url === current));
+      // Unlisted builds (PR previews under pr-<n>/) still show what is being viewed.
+      if (!versions.some(v => v.url === current)) {
+        const name = current.replace(/^pr-(\d+)\/$/, "PR #$1").replace(/\/$/, "");
+        select.add(new Option(name, current, true, true), 0);
+      }
+      select.addEventListener("change", async () => {
+        // Stay on the same page if it exists in the other version, else go to its index.
+        const target = new URL(select.value + page, siteRoot);
+        const ok = await fetch(target, { method: "HEAD" }).then(r => r.ok, () => false);
+        location.href = ok ? target : new URL(select.value, siteRoot);
+      });
+    })
+    .catch(() => select.parentElement.remove()); // local builds: no versions.json, so hide it
+})();
+</script>
