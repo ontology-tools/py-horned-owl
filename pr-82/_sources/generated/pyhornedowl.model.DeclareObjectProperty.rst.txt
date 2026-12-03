@@ -1,0 +1,10 @@
+DeclareObjectProperty
+=====================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DeclareObjectProperty
+   :members:
+   :undoc-members:
+   
+   

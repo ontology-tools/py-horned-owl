@@ -1,0 +1,10 @@
+DataRangeAtom
+=============
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataRangeAtom
+   :members:
+   :undoc-members:
+   
+   

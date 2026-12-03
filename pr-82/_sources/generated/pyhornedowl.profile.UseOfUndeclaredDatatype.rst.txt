@@ -1,0 +1,10 @@
+UseOfUndeclaredDatatype
+=======================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfUndeclaredDatatype
+   :members:
+   :undoc-members:
+   
+   

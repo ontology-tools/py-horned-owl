@@ -1,0 +1,10 @@
+DataComplementOf
+================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataComplementOf
+   :members:
+   :undoc-members:
+   
+   

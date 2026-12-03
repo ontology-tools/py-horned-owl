@@ -1,0 +1,10 @@
+UseOfDataOneOfWithMultipleLiterals
+==================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfDataOneOfWithMultipleLiterals
+   :members:
+   :undoc-members:
+   
+   

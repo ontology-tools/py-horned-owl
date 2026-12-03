@@ -1,0 +1,10 @@
+SubDataPropertyOf
+=================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: SubDataPropertyOf
+   :members:
+   :undoc-members:
+   
+   

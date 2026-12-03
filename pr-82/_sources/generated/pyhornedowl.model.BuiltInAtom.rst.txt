@@ -1,0 +1,10 @@
+BuiltInAtom
+===========
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: BuiltInAtom
+   :members:
+   :undoc-members:
+   
+   

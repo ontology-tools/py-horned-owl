@@ -1,0 +1,10 @@
+XSD
+===
+
+.. currentmodule:: pyhornedowl.vocab
+
+.. autoclass:: XSD
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+DisjointDataProperties
+======================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DisjointDataProperties
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+UseOfBuiltinDatatypeInDatatypeDefinition
+========================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfBuiltinDatatypeInDatatypeDefinition
+   :members:
+   :undoc-members:
+   
+   

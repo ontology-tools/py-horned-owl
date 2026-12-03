@@ -1,0 +1,10 @@
+UseOfNonSimplePropertyInObjectHasSelf
+=====================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonSimplePropertyInObjectHasSelf
+   :members:
+   :undoc-members:
+   
+   

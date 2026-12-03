@@ -1,0 +1,10 @@
+DataUnionOf
+===========
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataUnionOf
+   :members:
+   :undoc-members:
+   
+   

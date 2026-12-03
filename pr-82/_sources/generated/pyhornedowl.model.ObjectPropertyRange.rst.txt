@@ -1,0 +1,10 @@
+ObjectPropertyRange
+===================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectPropertyRange
+   :members:
+   :undoc-members:
+   
+   
