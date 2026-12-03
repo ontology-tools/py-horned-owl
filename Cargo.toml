@@ -16,8 +16,8 @@ version = "0.29"
 features = ["experimental-inspect", "multiple-pymethods"]
 
 [dependencies]
-horned-owl = "^4.0"
-horned-profile = "^4.0"
+horned-owl = "^6.0"
+horned-profile = "^6.0"
 py-horned-owl-reasoner = { path = "lib/reasoner" }
 py-horned-owl-macros = { path = "lib/macros" }
 curie = "0.1.2"

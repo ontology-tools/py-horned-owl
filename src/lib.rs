@@ -56,13 +56,14 @@ fn parse_serialization(serialization: &str) -> PyResult<InputFormat> {
 
 fn to_input_format(
     (resource_type, format): (ResourceType, Option<oxrdfio::RdfFormat>),
-) -> InputFormat {
+) -> Option<InputFormat> {
     match resource_type {
-        ResourceType::OFN => InputFormat::OFN,
-        ResourceType::OWX => InputFormat::OWX,
-        ResourceType::OMN => InputFormat::OMN,
-        ResourceType::OBO => InputFormat::OBO,
-        ResourceType::RDF => InputFormat::Rdf(format),
+        ResourceType::OFN => Some(InputFormat::OFN),
+        ResourceType::OWX => Some(InputFormat::OWX),
+        ResourceType::OMN => Some(InputFormat::OMN),
+        ResourceType::OBO => Some(InputFormat::OBO),
+        ResourceType::RDF => Some(InputFormat::Rdf(format)),
+        ResourceType::OML => None,
     }
 }
 
@@ -72,7 +73,7 @@ fn sniff_input_format(path: &Path) -> Option<InputFormat> {
     let mut buf = [0u8; 512];
     let n = File::open(path).ok()?.read(&mut buf).ok()?;
 
-    horned_owl::io::detect_format(&buf[..n]).map(to_input_format)
+    horned_owl::io::detect_format(&buf[..n]).and_then(to_input_format)
 }
 
 fn parser_config(
@@ -226,7 +227,7 @@ fn open_ontology_from_string(
         .as_deref()
         .map(parse_serialization)
         .transpose()?
-        .or_else(|| horned_owl::io::detect_format(ontology.as_bytes()).map(to_input_format));
+        .or_else(|| horned_owl::io::detect_format(ontology.as_bytes()).and_then(to_input_format));
 
     let b = Build::new_arc();
 
