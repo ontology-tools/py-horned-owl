@@ -1,0 +1,104 @@
+name: Prepare release
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - Cargo.toml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-prepare
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check version
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      release: ${{ steps.version.outputs.release }}
+      tag: ${{ steps.version.outputs.tag }}
+      prerelease: ${{ steps.version.outputs.prerelease }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: version
+        name: Is the Cargo.toml version unreleased?
+        run: |
+          version=$(python3 -c 'import tomllib; print(tomllib.load(open("Cargo.toml", "rb"))["package"]["version"])')
+          tag="v$version"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          # A semver pre-release (3.0.0-rc.1) becomes a PEP 440 one (3.0.0rc1).
+          [[ "$version" == *-* ]] && echo "prerelease=true" >> "$GITHUB_OUTPUT" || echo "prerelease=false" >> "$GITHUB_OUTPUT"
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then
+            echo "::notice::$tag is already released, nothing to prepare"
+            echo "release=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "release=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    needs: check
+    if: needs.check.outputs.release == 'true'
+    uses: ./.github/workflows/build.yaml
+    with:
+      sccache: false
+
+  draft:
+    name: Draft release
+    needs: [check, build]
+    runs-on: ubuntu-latest
+    permissions:
+      # Create the draft and upload its assets
+      contents: write
+      # Sign the attestations
+      id-token: write
+      attestations: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ needs.check.outputs.tag }}
+      PRERELEASE: ${{ needs.check.outputs.prerelease }}
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: wheels-*
+          merge-multiple: true
+          path: dist
+      - name: Generate artifact attestation
+        uses: actions/attest@v4
+        with:
+          subject-path: dist/*
+      - name: Create or update the draft
+        run: |
+          ls -l dist
+          if gh release view "$TAG" --json isDraft --jq .isDraft > is_draft 2>/dev/null; then
+            if [[ "$(cat is_draft)" != true ]]; then
+              echo "::error::$TAG is already published"
+              exit 1
+            fi
+            
+            gh release edit "$TAG" --target "$GITHUB_SHA"
+            gh release view "$TAG" --json assets --jq '.assets[].name' |
+              while read -r asset; do gh release delete-asset "$TAG" "$asset" --yes; done
+            gh release upload "$TAG" dist/*
+            action=Updated
+          else
+            flags=()
+            [[ "$PRERELEASE" == true ]] && flags+=(--prerelease)
+            gh release create "$TAG" dist/* --draft --target "$GITHUB_SHA" \
+              --title "$TAG" --generate-notes "${flags[@]}"
+            action=Created
+          fi
+          url=$(gh release view "$TAG" --json url --jq .url)
+          {
+            echo "### $action draft release $TAG"
+            echo
+            echo "Target: \`$GITHUB_SHA\`, $(ls dist | wc -l) files attached."
+            echo
+            echo "Review and publish the release: $url"
+          } >> "$GITHUB_STEP_SUMMARY"

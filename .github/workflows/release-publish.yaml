@@ -1,0 +1,106 @@
+# Uploads a release to PyPI when a maintainer publishes the draft made by
+# release-prepare.yaml, then publishes its docs.
+#
+# Only the release's own assets are uploaded, and only if each carries an
+# attestation from release-prepare.yaml on main for the tagged commit.
+name: Publish release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify release assets
+    if: startsWith(github.event.release.tag_name, 'v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      attestations: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - name: Download release assets
+        run: gh release download "$TAG" --dir dist
+      - name: Check the asset set
+        run: |
+          ls -l dist
+          shopt -s nullglob
+          sdists=(dist/*.tar.gz)
+          wheels=(dist/*.whl)
+          others=$(find dist -type f ! -name '*.whl' ! -name '*.tar.gz')
+          if (( ${#sdists[@]} != 1 || ${#wheels[@]} == 0 )) || [[ -n "$others" ]]; then
+            echo "::error::Expected one sdist, some wheels and nothing else; did the draft finish uploading?"
+            exit 1
+          fi
+      - name: Verify attestations
+        run: |
+          for f in dist/*; do
+            gh attestation verify "$f" \
+              --repo "$GH_REPO" \
+              --signer-workflow "$GH_REPO/.github/workflows/release-prepare.yaml" \
+              --source-ref refs/heads/main \
+              --source-digest "$GITHUB_SHA" \
+              --deny-self-hosted-runners > /dev/null
+            echo "verified $f"
+          done
+      - uses: actions/upload-artifact@v6
+        with:
+          name: dist
+          path: dist
+
+  pypi:
+    name: Publish to PyPI
+    needs: verify
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/py-horned-owl/
+    permissions:
+      # Trusted publishing and PEP 740 attestations
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: dist
+          path: dist
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  docs:
+    name: Publish docs
+    needs: pypi
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: gh-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: src
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - uses: actions/download-artifact@v7
+        with:
+          name: dist
+          path: dist
+      - name: Build docs
+        run: |
+          pip install -U sphinx furo
+          pip install --no-index --find-links dist/ --only-binary :all: py-horned-owl
+          sphinx-build -b html src/docs/source html
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: site
+      - name: Publish version folder
+        run: src/scripts/publish-docs.sh html "$TAG" site
+        env:
+          TAG: ${{ github.event.release.tag_name }}
