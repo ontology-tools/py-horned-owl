@@ -1,0 +1,10 @@
+Facet
+=====
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: Facet
+   :members:
+   :undoc-members:
+   
+   

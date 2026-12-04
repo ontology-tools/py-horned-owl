@@ -1,0 +1,10 @@
+PyReasoner
+==========
+
+.. currentmodule:: pyhornedowl.reasoning
+
+.. autoclass:: PyReasoner
+   :members:
+   :undoc-members:
+   
+   

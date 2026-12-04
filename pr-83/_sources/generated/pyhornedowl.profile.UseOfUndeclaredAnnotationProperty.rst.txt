@@ -1,0 +1,10 @@
+UseOfUndeclaredAnnotationProperty
+=================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfUndeclaredAnnotationProperty
+   :members:
+   :undoc-members:
+   
+   

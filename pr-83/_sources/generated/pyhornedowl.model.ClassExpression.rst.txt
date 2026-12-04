@@ -1,0 +1,10 @@
+ClassExpression
+===============
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ClassExpression
+   :members:
+   :undoc-members:
+   
+   

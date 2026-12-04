@@ -1,0 +1,10 @@
+UseOfNonSimplePropertyInIrreflexivePropertyAxiom
+================================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonSimplePropertyInIrreflexivePropertyAxiom
+   :members:
+   :undoc-members:
+   
+   

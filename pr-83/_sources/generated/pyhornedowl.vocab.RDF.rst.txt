@@ -1,0 +1,10 @@
+RDF
+===
+
+.. currentmodule:: pyhornedowl.vocab
+
+.. autoclass:: RDF
+   :members:
+   :undoc-members:
+   
+   

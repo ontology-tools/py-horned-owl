@@ -1,0 +1,10 @@
+DeclareClass
+============
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DeclareClass
+   :members:
+   :undoc-members:
+   
+   

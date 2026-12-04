@@ -1,0 +1,10 @@
+Literal
+=======
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: Literal
+   :members:
+   :undoc-members:
+   
+   

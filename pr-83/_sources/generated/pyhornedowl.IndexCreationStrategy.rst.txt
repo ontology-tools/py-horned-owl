@@ -1,0 +1,10 @@
+IndexCreationStrategy
+=====================
+
+.. currentmodule:: pyhornedowl
+
+.. autoclass:: IndexCreationStrategy
+   :members:
+   :undoc-members:
+   
+   

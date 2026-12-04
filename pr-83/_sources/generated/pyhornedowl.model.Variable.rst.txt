@@ -1,0 +1,10 @@
+Variable
+========
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: Variable
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+IrreflexiveObjectProperty
+=========================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: IrreflexiveObjectProperty
+   :members:
+   :undoc-members:
+   
+   

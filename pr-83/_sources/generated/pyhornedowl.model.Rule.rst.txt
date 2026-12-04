@@ -1,0 +1,10 @@
+Rule
+====
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: Rule
+   :members:
+   :undoc-members:
+   
+   

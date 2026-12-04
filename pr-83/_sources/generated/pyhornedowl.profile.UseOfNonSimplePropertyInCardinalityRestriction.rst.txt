@@ -1,0 +1,10 @@
+UseOfNonSimplePropertyInCardinalityRestriction
+==============================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonSimplePropertyInCardinalityRestriction
+   :members:
+   :undoc-members:
+   
+   
