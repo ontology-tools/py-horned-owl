@@ -1,5 +1,5 @@
-pyhornedowl.model.DataMaxCardinality
-====================================
+DataMaxCardinality
+==================
 
 .. currentmodule:: pyhornedowl.model
 

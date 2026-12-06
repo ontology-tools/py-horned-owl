@@ -1,5 +1,5 @@
-pyhornedowl.PrefixMapping
-=========================
+PrefixMapping
+=============
 
 .. currentmodule:: pyhornedowl
 

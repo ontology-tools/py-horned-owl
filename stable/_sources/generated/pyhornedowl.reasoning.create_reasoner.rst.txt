@@ -1,6 +1,6 @@
-pyhornedowl.reasoning.create\_reasoner
-======================================
+create\_reasoner
+================
 
 .. currentmodule:: pyhornedowl.reasoning
 
-.. autofunction:: create_reasoner
+.. autofunction:: pyhornedowl.reasoning.create_reasoner

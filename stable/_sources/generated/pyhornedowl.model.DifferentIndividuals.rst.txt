@@ -1,5 +1,5 @@
-pyhornedowl.model.DifferentIndividuals
-======================================
+DifferentIndividuals
+====================
 
 .. currentmodule:: pyhornedowl.model
 

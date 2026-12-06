@@ -1,5 +1,5 @@
-pyhornedowl.model.DataMinCardinality
-====================================
+DataMinCardinality
+==================
 
 .. currentmodule:: pyhornedowl.model
 

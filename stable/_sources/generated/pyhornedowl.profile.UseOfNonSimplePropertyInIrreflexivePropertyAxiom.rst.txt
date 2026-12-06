@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfNonSimplePropertyInIrreflexivePropertyAxiom
-====================================================================
+UseOfNonSimplePropertyInIrreflexivePropertyAxiom
+================================================
 
 .. currentmodule:: pyhornedowl.profile
 

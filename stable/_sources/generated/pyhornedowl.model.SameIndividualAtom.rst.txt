@@ -1,5 +1,5 @@
-pyhornedowl.model.SameIndividualAtom
-====================================
+SameIndividualAtom
+==================
 
 .. currentmodule:: pyhornedowl.model
 

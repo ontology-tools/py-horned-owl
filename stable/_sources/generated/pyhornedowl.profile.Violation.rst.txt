@@ -1,5 +1,5 @@
-pyhornedowl.profile.Violation
-=============================
+Violation
+=========
 
 .. currentmodule:: pyhornedowl.profile
 

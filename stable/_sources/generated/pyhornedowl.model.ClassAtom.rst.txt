@@ -1,5 +1,5 @@
-pyhornedowl.model.ClassAtom
-===========================
+ClassAtom
+=========
 
 .. currentmodule:: pyhornedowl.model
 

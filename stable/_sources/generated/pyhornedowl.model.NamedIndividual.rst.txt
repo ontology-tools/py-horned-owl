@@ -1,5 +1,5 @@
-pyhornedowl.model.NamedIndividual
-=================================
+NamedIndividual
+===============
 
 .. currentmodule:: pyhornedowl.model
 

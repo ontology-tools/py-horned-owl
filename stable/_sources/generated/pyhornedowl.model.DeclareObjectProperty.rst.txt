@@ -1,5 +1,5 @@
-pyhornedowl.model.DeclareObjectProperty
-=======================================
+DeclareObjectProperty
+=====================
 
 .. currentmodule:: pyhornedowl.model
 

@@ -1,5 +1,5 @@
-pyhornedowl.profile.Profile
-===========================
+Profile
+=======
 
 .. currentmodule:: pyhornedowl.profile
 

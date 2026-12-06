@@ -1,5 +1,5 @@
-pyhornedowl.model.ObjectPropertyDomain
-======================================
+ObjectPropertyDomain
+====================
 
 .. currentmodule:: pyhornedowl.model
 

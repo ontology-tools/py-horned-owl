@@ -19,6 +19,7 @@
    :toctree:
    :nosignatures:
 
+   __getattr__
    open_ontology
    open_ontology_from_file
    open_ontology_from_string
@@ -34,8 +35,10 @@
    :nosignatures:
 
    IndexCreationStrategy
+   Ontology
    PrefixMapping
-   PyIndexedOntology
+   Signature
+   SignatureIterator
 
 
 

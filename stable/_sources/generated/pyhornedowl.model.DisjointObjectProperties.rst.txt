@@ -1,5 +1,5 @@
-pyhornedowl.model.DisjointObjectProperties
-==========================================
+DisjointObjectProperties
+========================
 
 .. currentmodule:: pyhornedowl.model
 

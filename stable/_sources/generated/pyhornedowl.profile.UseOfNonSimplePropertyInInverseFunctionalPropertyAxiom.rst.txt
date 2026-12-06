@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfNonSimplePropertyInInverseFunctionalPropertyAxiom
-==========================================================================
+UseOfNonSimplePropertyInInverseFunctionalPropertyAxiom
+======================================================
 
 .. currentmodule:: pyhornedowl.profile
 

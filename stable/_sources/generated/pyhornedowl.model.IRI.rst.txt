@@ -1,5 +1,5 @@
-pyhornedowl.model.IRI
-=====================
+IRI
+===
 
 .. currentmodule:: pyhornedowl.model
 

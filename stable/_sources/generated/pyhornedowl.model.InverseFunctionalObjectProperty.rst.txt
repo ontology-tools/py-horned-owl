@@ -1,5 +1,5 @@
-pyhornedowl.model.InverseFunctionalObjectProperty
-=================================================
+InverseFunctionalObjectProperty
+===============================
 
 .. currentmodule:: pyhornedowl.model
 

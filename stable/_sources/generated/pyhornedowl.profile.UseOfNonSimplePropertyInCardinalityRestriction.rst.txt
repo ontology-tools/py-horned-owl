@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfNonSimplePropertyInCardinalityRestriction
-==================================================================
+UseOfNonSimplePropertyInCardinalityRestriction
+==============================================
 
 .. currentmodule:: pyhornedowl.profile
 

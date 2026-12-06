@@ -1,5 +1,5 @@
-pyhornedowl.reasoning.PyReasoner
-================================
+PyReasoner
+==========
 
 .. currentmodule:: pyhornedowl.reasoning
 

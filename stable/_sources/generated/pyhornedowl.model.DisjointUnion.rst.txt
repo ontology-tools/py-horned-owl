@@ -1,5 +1,5 @@
-pyhornedowl.model.DisjointUnion
-===============================
+DisjointUnion
+=============
 
 .. currentmodule:: pyhornedowl.model
 

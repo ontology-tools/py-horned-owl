@@ -1,0 +1,10 @@
+AnnotationAssertion
+===================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: AnnotationAssertion
+   :members:
+   :undoc-members:
+   
+   

@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfObjectPropertyInverse
-==============================================
+UseOfObjectPropertyInverse
+==========================
 
 .. currentmodule:: pyhornedowl.profile
 

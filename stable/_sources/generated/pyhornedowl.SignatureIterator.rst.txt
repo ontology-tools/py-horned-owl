@@ -1,0 +1,10 @@
+SignatureIterator
+=================
+
+.. currentmodule:: pyhornedowl
+
+.. autoclass:: SignatureIterator
+   :members:
+   :undoc-members:
+   
+   

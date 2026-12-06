@@ -1,5 +1,5 @@
-pyhornedowl.model.ObjectExactCardinality
-========================================
+ObjectExactCardinality
+======================
 
 .. currentmodule:: pyhornedowl.model
 

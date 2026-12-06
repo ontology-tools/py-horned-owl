@@ -1,5 +1,5 @@
-pyhornedowl.model.OntologyAnnotation
-====================================
+OntologyAnnotation
+==================
 
 .. currentmodule:: pyhornedowl.model
 

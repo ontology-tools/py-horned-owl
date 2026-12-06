@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfIllegalPunning
-=======================================
+UseOfIllegalPunning
+===================
 
 .. currentmodule:: pyhornedowl.profile
 

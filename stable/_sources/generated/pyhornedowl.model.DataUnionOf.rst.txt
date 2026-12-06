@@ -1,5 +1,5 @@
-pyhornedowl.model.DataUnionOf
-=============================
+DataUnionOf
+===========
 
 .. currentmodule:: pyhornedowl.model
 

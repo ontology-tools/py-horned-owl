@@ -1,5 +1,5 @@
-pyhornedowl.model.ObjectHasValue
-================================
+ObjectHasValue
+==============
 
 .. currentmodule:: pyhornedowl.model
 

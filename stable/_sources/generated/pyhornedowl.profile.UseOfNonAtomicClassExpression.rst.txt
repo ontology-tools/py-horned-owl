@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfNonAtomicClassExpression
-=================================================
+UseOfNonAtomicClassExpression
+=============================
 
 .. currentmodule:: pyhornedowl.profile
 

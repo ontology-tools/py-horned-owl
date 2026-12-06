@@ -1,5 +1,5 @@
-pyhornedowl.model.OntologyID
-============================
+OntologyID
+==========
 
 .. currentmodule:: pyhornedowl.model
 

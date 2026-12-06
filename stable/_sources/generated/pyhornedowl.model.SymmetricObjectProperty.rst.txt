@@ -1,5 +1,5 @@
-pyhornedowl.model.SymmetricObjectProperty
-=========================================
+SymmetricObjectProperty
+=======================
 
 .. currentmodule:: pyhornedowl.model
 

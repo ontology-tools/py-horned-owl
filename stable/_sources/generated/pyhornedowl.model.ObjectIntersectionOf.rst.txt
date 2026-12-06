@@ -1,5 +1,5 @@
-pyhornedowl.model.ObjectIntersectionOf
-======================================
+ObjectIntersectionOf
+====================
 
 .. currentmodule:: pyhornedowl.model
 

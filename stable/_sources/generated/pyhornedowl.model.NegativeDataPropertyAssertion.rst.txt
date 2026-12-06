@@ -1,5 +1,5 @@
-pyhornedowl.model.NegativeDataPropertyAssertion
-===============================================
+NegativeDataPropertyAssertion
+=============================
 
 .. currentmodule:: pyhornedowl.model
 

@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfDataOneOfWithMultipleLiterals
-======================================================
+UseOfDataOneOfWithMultipleLiterals
+==================================
 
 .. currentmodule:: pyhornedowl.profile
 

@@ -1,5 +1,5 @@
-pyhornedowl.model.AnnotationPropertyDomain
-==========================================
+AnnotationPropertyDomain
+========================
 
 .. currentmodule:: pyhornedowl.model
 

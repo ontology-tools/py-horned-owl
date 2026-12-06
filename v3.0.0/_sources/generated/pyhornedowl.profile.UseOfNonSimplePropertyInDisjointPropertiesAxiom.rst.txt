@@ -1,0 +1,10 @@
+UseOfNonSimplePropertyInDisjointPropertiesAxiom
+===============================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonSimplePropertyInDisjointPropertiesAxiom
+   :members:
+   :undoc-members:
+   
+   

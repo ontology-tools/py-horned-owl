@@ -1,5 +1,5 @@
-pyhornedowl.model.ClassAssertion
-================================
+ClassAssertion
+==============
 
 .. currentmodule:: pyhornedowl.model
 

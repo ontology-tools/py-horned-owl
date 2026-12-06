@@ -1,5 +1,5 @@
-pyhornedowl.model.DeclareDatatype
-=================================
+DeclareDatatype
+===============
 
 .. currentmodule:: pyhornedowl.model
 

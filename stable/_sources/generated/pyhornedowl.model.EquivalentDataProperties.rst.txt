@@ -1,5 +1,5 @@
-pyhornedowl.model.EquivalentDataProperties
-==========================================
+EquivalentDataProperties
+========================
 
 .. currentmodule:: pyhornedowl.model
 

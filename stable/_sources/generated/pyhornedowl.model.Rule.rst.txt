@@ -1,5 +1,5 @@
-pyhornedowl.model.Rule
-======================
+Rule
+====
 
 .. currentmodule:: pyhornedowl.model
 

@@ -1,5 +1,5 @@
-pyhornedowl.model.DataAllValuesFrom
-===================================
+DataAllValuesFrom
+=================
 
 .. currentmodule:: pyhornedowl.model
 

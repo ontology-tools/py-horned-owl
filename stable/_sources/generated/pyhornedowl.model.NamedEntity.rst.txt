@@ -1,0 +1,10 @@
+NamedEntity
+===========
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: NamedEntity
+   :members:
+   :undoc-members:
+   
+   

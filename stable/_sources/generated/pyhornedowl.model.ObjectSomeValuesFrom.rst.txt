@@ -1,5 +1,5 @@
-pyhornedowl.model.ObjectSomeValuesFrom
-======================================
+ObjectSomeValuesFrom
+====================
 
 .. currentmodule:: pyhornedowl.model
 

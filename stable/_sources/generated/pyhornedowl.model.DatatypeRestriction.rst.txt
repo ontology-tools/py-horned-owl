@@ -1,5 +1,5 @@
-pyhornedowl.model.DatatypeRestriction
-=====================================
+DatatypeRestriction
+===================
 
 .. currentmodule:: pyhornedowl.model
 

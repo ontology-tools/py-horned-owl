@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfDataRangeWithTooFewOperands
-====================================================
+UseOfDataRangeWithTooFewOperands
+================================
 
 .. currentmodule:: pyhornedowl.profile
 

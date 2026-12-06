@@ -1,5 +1,5 @@
-pyhornedowl.model.ReflexiveObjectProperty
-=========================================
+ReflexiveObjectProperty
+=======================
 
 .. currentmodule:: pyhornedowl.model
 

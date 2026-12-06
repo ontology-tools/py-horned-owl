@@ -1,5 +1,5 @@
-pyhornedowl.model.ObjectHasSelf
-===============================
+ObjectHasSelf
+=============
 
 .. currentmodule:: pyhornedowl.model
 

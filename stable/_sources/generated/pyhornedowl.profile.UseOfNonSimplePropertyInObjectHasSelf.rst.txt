@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfNonSimplePropertyInObjectHasSelf
-=========================================================
+UseOfNonSimplePropertyInObjectHasSelf
+=====================================
 
 .. currentmodule:: pyhornedowl.profile
 

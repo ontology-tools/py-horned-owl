@@ -1,5 +1,5 @@
-pyhornedowl.model.TransitiveObjectProperty
-==========================================
+TransitiveObjectProperty
+========================
 
 .. currentmodule:: pyhornedowl.model
 

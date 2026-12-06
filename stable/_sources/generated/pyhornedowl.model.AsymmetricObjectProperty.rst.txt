@@ -1,5 +1,5 @@
-pyhornedowl.model.AsymmetricObjectProperty
-==========================================
+AsymmetricObjectProperty
+========================
 
 .. currentmodule:: pyhornedowl.model
 

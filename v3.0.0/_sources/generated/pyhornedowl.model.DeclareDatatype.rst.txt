@@ -1,0 +1,10 @@
+DeclareDatatype
+===============
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DeclareDatatype
+   :members:
+   :undoc-members:
+   
+   

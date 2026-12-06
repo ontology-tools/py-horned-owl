@@ -1,6 +1,6 @@
-pyhornedowl.open\_ontology
-==========================
+open\_ontology
+==============
 
 .. currentmodule:: pyhornedowl
 
-.. autofunction:: open_ontology
+.. autofunction:: pyhornedowl.open_ontology

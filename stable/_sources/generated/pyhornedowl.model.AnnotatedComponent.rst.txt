@@ -1,5 +1,5 @@
-pyhornedowl.model.AnnotatedComponent
-====================================
+AnnotatedComponent
+==================
 
 .. currentmodule:: pyhornedowl.model
 

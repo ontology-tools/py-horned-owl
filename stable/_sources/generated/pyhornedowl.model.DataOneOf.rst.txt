@@ -1,5 +1,5 @@
-pyhornedowl.model.DataOneOf
-===========================
+DataOneOf
+=========
 
 .. currentmodule:: pyhornedowl.model
 

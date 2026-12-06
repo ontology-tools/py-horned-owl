@@ -1,11 +1,15 @@
 [
   {
-    "name": "stable (v2.0.0)",
+    "name": "stable (v3.0.0)",
     "url": "stable/"
   },
   {
     "name": "main (dev)",
     "url": "main/"
+  },
+  {
+    "name": "v3.0.0",
+    "url": "v3.0.0/"
   },
   {
     "name": "v2.0.0",

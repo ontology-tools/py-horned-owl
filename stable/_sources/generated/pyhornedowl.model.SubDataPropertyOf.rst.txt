@@ -1,5 +1,5 @@
-pyhornedowl.model.SubDataPropertyOf
-===================================
+SubDataPropertyOf
+=================
 
 .. currentmodule:: pyhornedowl.model
 

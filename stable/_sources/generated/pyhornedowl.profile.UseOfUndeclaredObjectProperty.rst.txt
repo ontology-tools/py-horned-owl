@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfUndeclaredObjectProperty
-=================================================
+UseOfUndeclaredObjectProperty
+=============================
 
 .. currentmodule:: pyhornedowl.profile
 

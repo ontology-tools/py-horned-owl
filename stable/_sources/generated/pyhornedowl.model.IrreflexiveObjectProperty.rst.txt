@@ -1,5 +1,5 @@
-pyhornedowl.model.IrreflexiveObjectProperty
-===========================================
+IrreflexiveObjectProperty
+=========================
 
 .. currentmodule:: pyhornedowl.model
 

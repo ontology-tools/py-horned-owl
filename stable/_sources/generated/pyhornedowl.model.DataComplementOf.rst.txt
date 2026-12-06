@@ -1,5 +1,5 @@
-pyhornedowl.model.DataComplementOf
-==================================
+DataComplementOf
+================
 
 .. currentmodule:: pyhornedowl.model
 

@@ -1,5 +1,5 @@
-pyhornedowl.model.AnnotationAssertion
-=====================================
+AnnotationAssertion
+===================
 
 .. currentmodule:: pyhornedowl.model
 

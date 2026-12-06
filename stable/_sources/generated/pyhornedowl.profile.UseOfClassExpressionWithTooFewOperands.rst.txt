@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfClassExpressionWithTooFewOperands
-==========================================================
+UseOfClassExpressionWithTooFewOperands
+======================================
 
 .. currentmodule:: pyhornedowl.profile
 

@@ -1,0 +1,10 @@
+DataHasValue
+============
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataHasValue
+   :members:
+   :undoc-members:
+   
+   

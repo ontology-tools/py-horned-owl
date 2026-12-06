@@ -1,5 +1,5 @@
-pyhornedowl.model.SubAnnotationPropertyOf
-=========================================
+SubAnnotationPropertyOf
+=======================
 
 .. currentmodule:: pyhornedowl.model
 

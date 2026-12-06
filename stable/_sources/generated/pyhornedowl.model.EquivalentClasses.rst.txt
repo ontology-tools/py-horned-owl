@@ -1,5 +1,5 @@
-pyhornedowl.model.EquivalentClasses
-===================================
+EquivalentClasses
+=================
 
 .. currentmodule:: pyhornedowl.model
 

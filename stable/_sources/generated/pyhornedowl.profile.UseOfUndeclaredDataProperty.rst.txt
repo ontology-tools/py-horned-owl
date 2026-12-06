@@ -1,5 +1,5 @@
-pyhornedowl.profile.UseOfUndeclaredDataProperty
-===============================================
+UseOfUndeclaredDataProperty
+===========================
 
 .. currentmodule:: pyhornedowl.profile
 

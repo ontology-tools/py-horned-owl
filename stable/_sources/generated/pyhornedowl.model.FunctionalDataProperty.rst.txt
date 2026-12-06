@@ -1,5 +1,5 @@
-pyhornedowl.model.FunctionalDataProperty
-========================================
+FunctionalDataProperty
+======================
 
 .. currentmodule:: pyhornedowl.model
 
