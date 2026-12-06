@@ -28,8 +28,6 @@ jobs:
           rustup component add rustfmt
           cargo fmt --all --check
 
-  # A release PR comes from release/v<version> and bumps Cargo.toml to that
-  # version. Merging it makes release-prepare.yaml draft the release.
   release-branch:
     name: Check release branch
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'release/')
@@ -81,8 +79,6 @@ jobs:
           name: docs-html
           path: docs/build
 
-  # Docs of main at /main/ on gh-pages. Release docs are published by
-  # release-publish.yaml.
   deploy-docs:
     needs: [build-docs, build]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
