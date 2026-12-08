@@ -67,18 +67,17 @@ impl PyIndexedOntology {
         Ok(())
     }
 
-    /// Gets all annotated value for an entity and annotation property.
+    /// Gets the annotation values of a subject, optionally only for one property.
     ///
     /// Note: The order is neither necessarily the same as in the ontology neither is it stable.
-    /// Get all annotation values with `Ontology.get_annotations`.
     #[pyo3(signature = (subject, property = None))]
     pub fn get_annotations(
         &mut self,
         py: Python<'_>,
-        subject: model::AnnotationSubject,
+        subject: model::AnnotationSubjectParam,
         property: Option<model::IRIParam>,
     ) -> PyResult<Vec<model::AnnotationValue>> {
-        let subject = subject.into();
+        let subject = into_subject!(self, py, subject);
         let property = property
             .map(|p| p.into_iri(&self.mapping.borrow(py).0, &self.build.read().unwrap()))
             .transpose()?;
@@ -95,12 +94,12 @@ impl PyIndexedOntology {
     pub fn add_annotation(
         &mut self,
         py: Python<'_>,
-        entity: model::AnnotationSubject,
+        entity: model::AnnotationSubjectParam,
         property: model::IRIParam,
         value: model::AnnotationValue,
         annotations: Option<HashSet<model::Annotation>>,
     ) -> PyResult<bool> {
-        let subject = entity.into();
+        let subject = into_subject!(self, py, entity);
         let property = into_iri!(self, py, property);
         Ok(self.insert(AnnotatedComponent {
             component: Component::AnnotationAssertion(AnnotationAssertion {
@@ -124,11 +123,11 @@ impl PyIndexedOntology {
     pub fn remove_annotation(
         &mut self,
         py: Python<'_>,
-        entity: model::AnnotationSubject,
+        entity: model::AnnotationSubjectParam,
         property: model::IRIParam,
         value: model::AnnotationValue,
     ) -> PyResult<usize> {
-        let subject = entity.into();
+        let subject = into_subject!(self, py, entity);
         let property = into_iri!(self, py, property);
         let value: AnnotationValue<ArcStr> = value.into();
 
@@ -155,11 +154,12 @@ impl PyIndexedOntology {
     #[pyo3(signature = (entity, languages = None, *, default = None))]
     pub fn get_label(
         &self,
-        entity: model::AnnotationSubject,
+        py: Python<'_>,
+        entity: model::AnnotationSubjectParam,
         languages: Option<Vec<String>>,
         default: Option<String>,
     ) -> PyResult<Option<String>> {
-        let subject = entity.into();
+        let subject = into_subject!(self, py, entity);
         let labels = self.labels(&subject);
         let languages = languages.unwrap_or_else(|| vec![String::new()]);
         for language in languages.iter() {
