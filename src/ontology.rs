@@ -32,6 +32,12 @@ macro_rules! into_iri {
     };
 }
 
+macro_rules! into_subject {
+    ($s:ident, $py:ident, $subject:ident) => {
+        $subject.into_subject(&$s.mapping.borrow($py).0, &$s.build.read().unwrap())?
+    };
+}
+
 mod annotations;
 mod iri;
 mod modify;
