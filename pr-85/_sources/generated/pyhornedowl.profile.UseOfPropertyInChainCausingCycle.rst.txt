@@ -1,0 +1,10 @@
+UseOfPropertyInChainCausingCycle
+================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfPropertyInChainCausingCycle
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+OntologyAnnotation
+==================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: OntologyAnnotation
+   :members:
+   :undoc-members:
+   
+   

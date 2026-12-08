@@ -1,0 +1,10 @@
+ObjectHasValue
+==============
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectHasValue
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+UseOfNonSimplePropertyInInverseFunctionalPropertyAxiom
+======================================================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonSimplePropertyInInverseFunctionalPropertyAxiom
+   :members:
+   :undoc-members:
+   
+   

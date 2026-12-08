@@ -1,0 +1,10 @@
+DataMaxCardinality
+==================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DataMaxCardinality
+   :members:
+   :undoc-members:
+   
+   

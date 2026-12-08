@@ -1,0 +1,10 @@
+DatatypeRestriction
+===================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DatatypeRestriction
+   :members:
+   :undoc-members:
+   
+   
