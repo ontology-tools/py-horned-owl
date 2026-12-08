@@ -443,3 +443,16 @@ impl AnnotatedComponent {
         self.serialize(None, None)
     }
 }
+
+#[pymethods]
+impl ComponentBase {
+    fn with_annotations(
+        slf: &Bound<'_, Self>,
+        annotations: BTreeSetWrap<Annotation>,
+    ) -> PyResult<AnnotatedComponent> {
+        Ok(AnnotatedComponent {
+            component: slf.extract()?,
+            annotations,
+        })
+    }
+}

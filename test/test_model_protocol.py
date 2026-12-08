@@ -539,3 +539,14 @@ def test_flatten_long_chain_preserves_order(operator):
     result = expression.flatten()
     assert result.operands == values
     assert result.flatten() == result
+
+
+def test_with_annotations():
+    o = Ontology()
+    note = Annotation(o.annotation_property(B_IRI), "note")
+    axiom = SubClassOf(A_IRI, B_IRI)
+    annotated = axiom.with_annotations([note])
+    assert annotated == AnnotatedComponent(axiom, {note})
+    assert axiom.with_annotations(set()) == AnnotatedComponent(axiom, set())
+    with pytest.raises(TypeError):
+        axiom.with_annotations("note")
