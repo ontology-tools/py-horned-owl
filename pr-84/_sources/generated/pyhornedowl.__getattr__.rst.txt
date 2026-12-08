@@ -1,6 +1,0 @@
-\_\_getattr\_\_
-===============
-
-.. currentmodule:: pyhornedowl
-
-.. autofunction:: pyhornedowl.__getattr__
