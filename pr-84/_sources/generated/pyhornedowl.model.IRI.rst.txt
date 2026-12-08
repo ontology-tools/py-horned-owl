@@ -1,0 +1,10 @@
+IRI
+===
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: IRI
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+EntityKind
+==========
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: EntityKind
+   :members:
+   :undoc-members:
+   
+   

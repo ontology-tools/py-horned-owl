@@ -1,0 +1,10 @@
+OWL
+===
+
+.. currentmodule:: pyhornedowl.vocab
+
+.. autoclass:: OWL
+   :members:
+   :undoc-members:
+   
+   

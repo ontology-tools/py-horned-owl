@@ -1,0 +1,10 @@
+ObjectExactCardinality
+======================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectExactCardinality
+   :members:
+   :undoc-members:
+   
+   

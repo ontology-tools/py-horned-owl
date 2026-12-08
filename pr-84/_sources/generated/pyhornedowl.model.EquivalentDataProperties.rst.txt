@@ -1,0 +1,10 @@
+EquivalentDataProperties
+========================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: EquivalentDataProperties
+   :members:
+   :undoc-members:
+   
+   

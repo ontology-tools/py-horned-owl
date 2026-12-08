@@ -1,0 +1,6 @@
+create\_structural\_reasoner
+============================
+
+.. currentmodule:: pyhornedowl.reasoning
+
+.. autofunction:: pyhornedowl.reasoning.create_structural_reasoner

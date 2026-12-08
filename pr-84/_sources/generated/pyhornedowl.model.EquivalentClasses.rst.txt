@@ -1,0 +1,10 @@
+EquivalentClasses
+=================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: EquivalentClasses
+   :members:
+   :undoc-members:
+   
+   

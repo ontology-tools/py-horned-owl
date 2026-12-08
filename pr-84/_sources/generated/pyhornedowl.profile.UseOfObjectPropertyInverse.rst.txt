@@ -1,0 +1,10 @@
+UseOfObjectPropertyInverse
+==========================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfObjectPropertyInverse
+   :members:
+   :undoc-members:
+   
+   

@@ -1,0 +1,10 @@
+ObjectPropertyExpression
+========================
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: ObjectPropertyExpression
+   :members:
+   :undoc-members:
+   
+   

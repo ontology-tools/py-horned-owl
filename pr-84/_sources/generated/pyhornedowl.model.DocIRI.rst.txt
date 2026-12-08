@@ -1,0 +1,10 @@
+DocIRI
+======
+
+.. currentmodule:: pyhornedowl.model
+
+.. autoclass:: DocIRI
+   :members:
+   :undoc-members:
+   
+   

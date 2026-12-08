@@ -1,0 +1,6 @@
+open\_ontology\_from\_string
+============================
+
+.. currentmodule:: pyhornedowl
+
+.. autofunction:: pyhornedowl.open_ontology_from_string

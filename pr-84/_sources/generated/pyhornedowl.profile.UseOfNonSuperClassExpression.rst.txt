@@ -1,0 +1,10 @@
+UseOfNonSuperClassExpression
+============================
+
+.. currentmodule:: pyhornedowl.profile
+
+.. autoclass:: UseOfNonSuperClassExpression
+   :members:
+   :undoc-members:
+   
+   
