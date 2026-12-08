@@ -105,6 +105,44 @@ impl<'py> FromPyObject<'_, 'py> for IRIParam {
     }
 }
 
+/// Ontology input for an annotation subject: an anonymous individual (or a
+/// `_:` string).
+#[derive(Debug, Clone)]
+pub enum AnnotationSubjectParam {
+    AnonymousIndividual(AnonymousIndividual),
+    IRI(IRIParam),
+}
+
+impl AnnotationSubjectParam {
+    pub fn into_subject(
+        self,
+        prefix_mapping: &curie::PrefixMapping,
+        build: &Build<ArcStr>,
+    ) -> PyResult<horned_owl::model::AnnotationSubject<ArcStr>> {
+        match self {
+            AnnotationSubjectParam::AnonymousIndividual(individual) => {
+                Ok(AnnotationSubject::from(individual).into())
+            }
+            AnnotationSubjectParam::IRI(iri) => Ok(iri.into_iri(prefix_mapping, build)?.into()),
+        }
+    }
+}
+
+impl<'py> FromPyObject<'_, 'py> for AnnotationSubjectParam {
+    const INPUT_TYPE: PyStaticExpr =
+        type_hint_union!(AnnotationSubject::INPUT_TYPE, <(String, bool)>::INPUT_TYPE);
+    type Error = PyErr;
+
+    fn extract(ob: Borrowed<'_, 'py, PyAny>) -> Result<Self, Self::Error> {
+        if let Ok(AnnotationSubject::AnonymousIndividual(individual)) =
+            ob.extract::<AnnotationSubject>()
+        {
+            return Ok(AnnotationSubjectParam::AnonymousIndividual(individual));
+        }
+        ob.extract::<IRIParam>().map(AnnotationSubjectParam::IRI)
+    }
+}
+
 #[pymodule(name = "model")]
 pub mod py_model {
     #[pymodule_export]

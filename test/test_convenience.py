@@ -226,7 +226,7 @@ def test_annotations_preserve_values_and_axiom_annotations(o, entities):
         assert not o.add_annotation(a, ap, value, annotations=provenance)
     assert set(o.get_annotations(a, ap)) == set(values)
     assert set(o.get_annotations(str(a.iri), ap)) == set(values)
-    assert o.get_annotations("ex:A", ap) == []  # Subjects are already-resolved IRIs.
+    assert set(o.get_annotations("ex:A", ap)) == set(values)
     assertions = o.query_components(AnnotationAssertion, including=a)
     assert len(assertions) == 5
     assert all(ax.annotations == provenance for ax in assertions)
@@ -264,6 +264,22 @@ def test_anonymous_annotation_subjects(o):
     assert len(o.query_components(AnnotationAssertion)) == 1
     assert o.remove_annotation("_:subject", "ex:note", "value") == 1
     assert not o.get_annotations(subject)
+
+
+def test_annotation_subjects_expand_curies(o, entities):
+    a, _, _ = entities
+    assert o.add_annotation("ex:A", "ex:note", "value")
+    assert o.get_annotations(a, "ex:note") == [SimpleLiteral("value")]
+    assert o.get_annotations("ex:A", "ex:note") == [SimpleLiteral("value")]
+    assert o.get_annotations(("ex:A", False), "ex:note") == [SimpleLiteral("value")]
+    assert o.get_annotations(("ex:A", True), "ex:note") == []  # Taken as an absolute IRI.
+    o.set_label("ex:A", "Label")
+    assert o.get_label("ex:A") == "Label"
+    assert o.get_label(a) == "Label"
+    assert o.remove_annotation("ex:A", "ex:note", "value") == 1
+    assert o.get_annotations(a, "ex:note") == []
+    with pytest.raises(ValueError, match="Cannot expand CURIE"):
+        o.get_annotations("unknown:A")
 
 
 def test_language_aware_labels(o, entities):
