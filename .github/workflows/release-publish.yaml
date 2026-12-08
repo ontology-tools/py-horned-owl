@@ -49,7 +49,7 @@ jobs:
               --deny-self-hosted-runners > /dev/null
             echo "verified $f"
           done
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist
@@ -65,7 +65,7 @@ jobs:
       # Trusted publishing and PEP 740 attestations
       id-token: write
     steps:
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: dist
           path: dist
@@ -81,13 +81,13 @@ jobs:
       group: gh-pages
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           path: src
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.14'
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: dist
           path: dist
@@ -96,7 +96,7 @@ jobs:
           pip install -U sphinx furo
           pip install --no-index --find-links dist/ --only-binary :all: py-horned-owl
           sphinx-build -b html src/docs/source html
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: gh-pages
           path: site

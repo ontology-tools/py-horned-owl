@@ -25,7 +25,7 @@ jobs:
       tag: ${{ steps.version.outputs.tag }}
       prerelease: ${{ steps.version.outputs.prerelease }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - id: version
         name: Is the Cargo.toml version unreleased?
         run: |
@@ -64,7 +64,7 @@ jobs:
       TAG: ${{ needs.check.outputs.tag }}
       PRERELEASE: ${{ needs.check.outputs.prerelease }}
     steps:
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           pattern: wheels-*
           merge-multiple: true
