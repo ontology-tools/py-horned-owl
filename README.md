@@ -74,7 +74,7 @@ profiles (`pyhornedowl.profile.check_profile`, `conformant_profiles`) and offers
 a reasoner interface (`pyhornedowl.reasoning`) with a built-in structural
 reasoner and support for external horned-owl reasoners.
 
-For more information please visit the [documentation](https://ontology-tools.github.io/py-horned-owl/). 
+For more information please visit the [documentation](https://ontology-tools.github.io/py-horned-owl/).
 
 
 ## Citing 
